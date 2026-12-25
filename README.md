@@ -19,7 +19,7 @@ Races are central and some are explicitly banned from play. Skills, quests, tier
 | **Contents** | 55 source files · 2 maps · 675 icon sheets |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/psiforged
+https://atomixentertainment.org/psiforged
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
